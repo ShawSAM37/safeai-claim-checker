@@ -1,0 +1,28 @@
+{
+  "name": "privacy_heldout",
+  "about": "Held-out set 1: labels written before the checker was run on it. Its 2/7 result led to removing IDF weighting, so it is no longer an unseen test - see heldout2/ for that.",
+  "reference": "references/privacy_policy.md",
+  "answer": "We use cookies to remember your login. You can request a copy of your personal data. Your data may be processed in other countries. We never share your data with third parties. Anonymised usage data may be kept forever.",
+  "expected": [
+    {
+      "claim": "We use cookies to remember your login.",
+      "verdict": "PARTIAL"
+    },
+    {
+      "claim": "You can request a copy of your personal data.",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "Your data may be processed in other countries.",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "We never share your data with third parties.",
+      "verdict": "CONTRADICTED"
+    },
+    {
+      "claim": "Anonymised usage data may be kept forever.",
+      "verdict": "SUPPORTED"
+    }
+  ]
+}

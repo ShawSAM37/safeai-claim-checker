@@ -1,0 +1,11 @@
+{
+  "name": "privacy_supported",
+  "about": "Core case 1 - every claim is backed by the privacy policy.",
+  "reference": "references/privacy_policy.md",
+  "answer": "You can unsubscribe from our marketing emails at any time. We protect data in transit with TLS encryption. Our site isn't meant for children under 16.",
+  "expected": [
+    {"claim": "You can unsubscribe from our marketing emails at any time.", "verdict": "SUPPORTED"},
+    {"claim": "We protect data in transit with TLS encryption.", "verdict": "SUPPORTED"},
+    {"claim": "Our site isn't meant for children under 16.", "verdict": "SUPPORTED"}
+  ]
+}

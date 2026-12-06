@@ -1,0 +1,12 @@
+{
+  "name": "terms_heldout2",
+  "about": "Second held-out set: labels written before the checker was run on it.",
+  "reference": "references/terms_of_use.md",
+  "answer": "You must not upload harmful code to the site. Third-party sites linked from ours are endorsed by SAFE AI Global. Changes to these terms take effect 30 days after posting. You may download site content for internal purposes.",
+  "expected": [
+    {"claim": "You must not upload harmful code to the site.", "verdict": "SUPPORTED"},
+    {"claim": "Third-party sites linked from ours are endorsed by SAFE AI Global.", "verdict": "CONTRADICTED"},
+    {"claim": "Changes to these terms take effect 30 days after posting.", "verdict": "CONTRADICTED"},
+    {"claim": "You may download site content for internal purposes.", "verdict": "SUPPORTED"}
+  ]
+}

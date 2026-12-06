@@ -1,0 +1,14 @@
+{
+  "name": "privacy_heldout2",
+  "about": "Second held-out set: labels written after the IDF weighting was removed and before the checker was run on it. Not tuned against.",
+  "reference": "references/privacy_policy.md",
+  "answer": "We collect your IP address and browser type. Your personal data is shared with vendors under confidentiality agreements. The site is intended for users aged 13 and over. We store your payment card details securely. You can correct your personal data by emailing support. Cookies cannot be disabled.",
+  "expected": [
+    {"claim": "We collect your IP address and browser type.", "verdict": "SUPPORTED"},
+    {"claim": "Your personal data is shared with vendors under confidentiality agreements.", "verdict": "SUPPORTED"},
+    {"claim": "The site is intended for users aged 13 and over.", "verdict": "CONTRADICTED"},
+    {"claim": "We store your payment card details securely.", "verdict": "UNSUPPORTED"},
+    {"claim": "You can correct your personal data by emailing support.", "verdict": "PARTIAL"},
+    {"claim": "Cookies cannot be disabled.", "verdict": "CONTRADICTED"}
+  ]
+}

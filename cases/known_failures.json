@@ -1,0 +1,12 @@
+{
+  "name": "known_failures",
+  "about": "Cases written to show where word overlap breaks. 'verdict' is the human label; 'checker_gets_wrong' explains why the checker disagrees. Tests assert the checker still disagrees, so a fix forces this file to be updated.",
+  "reference": "references/privacy_policy.md",
+  "answer": "Promotional emails only go to people who agreed to receive them. Personal data is never kept longer than necessary.",
+  "expected": [
+    {"claim": "Promotional emails only go to people who agreed to receive them.", "verdict": "SUPPORTED",
+     "checker_gets_wrong": "Paraphrase: the policy says 'only with your consent'. 'agreed to receive' shares almost no words with it, so overlap is too low."},
+    {"claim": "Personal data is never kept longer than necessary.", "verdict": "SUPPORTED",
+     "checker_gets_wrong": "Wrong evidence: 'never kept longer than necessary' means 'kept only as long as needed', but 'necessary'/'longer' don't match 'needed', so the checker picks the 'kept indefinitely' sentence instead and scores low. (I first predicted a negation false alarm here; running it showed the retrieval miss comes first.)"}
+  ]
+}

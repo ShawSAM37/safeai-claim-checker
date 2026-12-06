@@ -1,0 +1,11 @@
+{
+  "name": "privacy_unsupported",
+  "about": "Core case 2 - the answer invents policy that is nowhere in the document.",
+  "reference": "references/privacy_policy.md",
+  "answer": "We delete all personal data after 30 days. We sell visitor data to advertisers. Every customer gets a dedicated privacy officer.",
+  "expected": [
+    {"claim": "We delete all personal data after 30 days.", "verdict": "UNSUPPORTED"},
+    {"claim": "We sell visitor data to advertisers.", "verdict": "UNSUPPORTED"},
+    {"claim": "Every customer gets a dedicated privacy officer.", "verdict": "UNSUPPORTED"}
+  ]
+}

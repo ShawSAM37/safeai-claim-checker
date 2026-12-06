@@ -1,0 +1,12 @@
+{
+  "name": "privacy_missing_fact",
+  "about": "Stretch - every claim is true, but the answer drops a condition the policy attaches to deletion.",
+  "reference": "references/privacy_policy.md",
+  "answer": "You can ask us to delete your personal data. You can also unsubscribe from marketing emails at any time.",
+  "expected": [
+    {"claim": "You can ask us to delete your personal data.", "verdict": "SUPPORTED"},
+    {"claim": "You can also unsubscribe from marketing emails at any time.", "verdict": "SUPPORTED"}
+  ],
+  "required": ["subject to legal obligations", "unsubscribe from marketing emails"],
+  "expected_missing": ["subject to legal obligations"]
+}

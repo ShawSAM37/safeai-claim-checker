@@ -1,0 +1,10 @@
+{
+  "name": "terms_off_topic",
+  "about": "Stretch - the answer talks about things the terms never cover.",
+  "reference": "references/terms_of_use.md",
+  "answer": "SafeAI offers a 14-day free trial of its agent platform. Our support desk is open 9am to 5pm on weekdays.",
+  "expected": [
+    {"claim": "SafeAI offers a 14-day free trial of its agent platform.", "verdict": "UNSUPPORTED"},
+    {"claim": "Our support desk is open 9am to 5pm on weekdays.", "verdict": "UNSUPPORTED"}
+  ]
+}

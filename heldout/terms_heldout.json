@@ -1,0 +1,16 @@
+{
+  "name": "terms_heldout",
+  "about": "Held-out set 1: labels written before the checker was run on it. Its 2/7 result led to removing IDF weighting, so it is no longer an unseen test - see heldout2/ for that.",
+  "reference": "references/terms_of_use.md",
+  "answer": "You may print site content for internal use. SAFE AI Global is liable for all damages from using the site.",
+  "expected": [
+    {
+      "claim": "You may print site content for internal use.",
+      "verdict": "SUPPORTED"
+    },
+    {
+      "claim": "SAFE AI Global is liable for all damages from using the site.",
+      "verdict": "CONTRADICTED"
+    }
+  ]
+}

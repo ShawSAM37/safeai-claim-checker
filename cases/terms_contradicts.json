@@ -1,0 +1,11 @@
+{
+  "name": "terms_contradicts",
+  "about": "Stretch - claims that say the opposite of the terms, next to one that is fine.",
+  "reference": "references/terms_of_use.md",
+  "answer": "Disputes are settled under UK law. You may reuse site content for commercial purposes. The site is provided as is, without warranties.",
+  "expected": [
+    {"claim": "Disputes are settled under UK law.", "verdict": "CONTRADICTED"},
+    {"claim": "You may reuse site content for commercial purposes.", "verdict": "CONTRADICTED"},
+    {"claim": "The site is provided as is, without warranties.", "verdict": "SUPPORTED"}
+  ]
+}
