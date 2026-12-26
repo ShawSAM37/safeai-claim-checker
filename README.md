@@ -240,3 +240,9 @@ cases/               labelled cases (core + stretch + known failures)
 heldout/             held-out set 1 (used to decide to drop IDF, so no longer clean)
 heldout2/            held-out set 2, the clean unseen-claims number
 ```
+
+## Author & License
+
+Sameer Shaw — [shawsam37.github.io](https://shawsam37.github.io) · [GitHub](https://github.com/ShawSAM37)
+
+Released under the [MIT License](LICENSE).
